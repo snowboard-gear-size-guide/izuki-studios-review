@@ -1,5 +1,11 @@
 # Cherry Red Phoenix Card Holder Review: Is the $90 Limited Edition Worth It?
 
+![Cherry Red Phoenix Card Holder, front view](https://cdn.shopify.com/s/files/1/0707/4385/1264/files/red_phoenix_white_bg.jpg?v=1797715808&width=800)
+
+![Cherry Red Phoenix Card Holder, back view](https://cdn.shopify.com/s/files/1/0707/4385/1264/files/cherry_red_back_white_bg_v2.jpg?v=1751001578&width=800)
+
+*Product images: izuki studios.*
+
 *Last updated: December 2026 · Affiliate disclosure: links to izuki studios are affiliate links; we may earn a commission at no extra cost to you.*
 
 **Quick answer:** The Cherry Red Phoenix Card Holder from izuki studios is a $90 leather card holder with an embossed phoenix, five pockets and an RFID-blocking layer. The brand lists it as a limited edition of 100. It is worth considering if you want a bold, giftable piece and accept that returns and exchanges are not offered.
