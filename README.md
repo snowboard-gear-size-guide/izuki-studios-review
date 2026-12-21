@@ -1,5 +1,14 @@
 # izuki studios Review: Handcrafted Koi, Phoenix and Tiger Leather Wallets
 
+<p>
+<img src="https://cdn.shopify.com/s/files/1/0707/4385/1264/files/red_phoenix_white_bg.jpg?v=1797715808&width=400" alt="Cherry Red Phoenix Card Holder" width="24%">
+<img src="https://cdn.shopify.com/s/files/1/0707/4385/1264/files/green_koi_front_v3.jpg?v=1782669062&width=400" alt="Emerald Green Koi Card Holder" width="24%">
+<img src="https://cdn.shopify.com/s/files/1/0707/4385/1264/files/black_tiger_front_white_bg.jpg?v=1769683248&width=400" alt="Black Tiger Card Holder" width="24%">
+<img src="https://cdn.shopify.com/s/files/1/0707/4385/1264/files/black_koi_ph_front_v2.jpg?v=1772783726&width=400" alt="Black Koi Passport Holder" width="24%">
+</p>
+
+*Left to right: Cherry Red Phoenix Card Holder, Emerald Green Koi Card Holder, Black Tiger Card Holder, Black Koi Passport Holder. Product images: izuki studios.*
+
 *Last updated: December 2026 · Affiliate disclosure: links to izuki studios in this repository are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. Our write-ups use information published on the brand's own website, and we flag anything we could not verify.*
 
 **Quick answer:** izuki studios is a small Toronto-based leather goods brand that sells card holders, passport holders and wallets embossed with East Asian-inspired designs such as koi, phoenix and tiger. The pieces are listed at $90 to $120, ship free worldwide, and carry an RFID-blocking layer. They suit buyers who want a statement piece and are comfortable with a **no returns or exchanges** policy.
