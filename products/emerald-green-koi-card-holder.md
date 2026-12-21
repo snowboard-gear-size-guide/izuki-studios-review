@@ -1,5 +1,11 @@
 # Emerald Green Koi Card Holder Review: A $90 Handcrafted Leather Card Holder
 
+![Emerald Green Koi Card Holder, front view](https://cdn.shopify.com/s/files/1/0707/4385/1264/files/green_koi_front_v3.jpg?v=1782669062&width=800)
+
+![Emerald Green Koi Card Holder, back view](https://cdn.shopify.com/s/files/1/0707/4385/1264/files/green_koi_back_v2.jpg?v=1764288653&width=800)
+
+*Product images: izuki studios.*
+
 *Last updated: December 2026 · Affiliate disclosure: links to izuki studios are affiliate links; we may earn a commission at no extra cost to you.*
 
 **Quick answer:** The Emerald Green Koi Card Holder from izuki studios costs $90 and is made from top-grain cowhide embossed with a koi design. It has five pockets and an RFID-blocking layer. It is a strong pick for gifting or for anyone who likes the koi motif, with the caveat that the brand does not accept returns or exchanges.
