@@ -1,5 +1,11 @@
 # Black Koi Passport Holder Review: Is the $120 Leather Passport Holder Worth It?
 
+![Black Koi Passport Holder, front view](https://cdn.shopify.com/s/files/1/0707/4385/1264/files/black_koi_ph_front_v2.jpg?v=1772783726&width=800)
+
+![Black Koi Passport Holder, inside view with pockets](https://cdn.shopify.com/s/files/1/0707/4385/1264/files/black-inside-ph.jpg?v=1772783726&width=800)
+
+*Product images: izuki studios.*
+
 *Last updated: December 2026 · Affiliate disclosure: links to izuki studios are affiliate links; we may earn a commission at no extra cost to you.*
 
 **Quick answer:** The Black Koi Passport Holder from izuki studios costs $120 and is made from top-grain cowhide with an embossed koi design and RFID protection. It has two large pockets for passports or documents, one medium pocket and four card pockets. It is a stylish travel accessory, but the brand does not accept returns or exchanges, and the page does not mention cash capacity.
