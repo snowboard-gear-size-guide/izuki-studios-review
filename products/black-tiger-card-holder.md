@@ -1,5 +1,11 @@
 # Black Tiger Card Holder Review: Is This $90 Leather Card Holder Worth Buying?
 
+![Black Tiger Card Holder, front view](https://cdn.shopify.com/s/files/1/0707/4385/1264/files/black_tiger_front_white_bg.jpg?v=1769683248&width=800)
+
+![Black Tiger Card Holder, back view](https://cdn.shopify.com/s/files/1/0707/4385/1264/files/black_back_white_bg_ce229c1c-0bae-45c8-b982-007416f85289.jpg?v=1769683248&width=800)
+
+*Product images: izuki studios.*
+
 *Last updated: December 2026 · Affiliate disclosure: links to izuki studios are affiliate links; we may earn a commission at no extra cost to you.*
 
 **Quick answer:** The Black Tiger Card Holder from izuki studios is a $90 top-grain leather card holder with an embossed tiger, five pockets and an RFID-blocking layer. It is the most understated of the brand's three card-holder designs, which makes it a good first pick. The main drawback is the no returns or exchanges policy.
