@@ -1,5 +1,13 @@
 # Koi vs Phoenix vs Tiger: Which izuki studios Card Holder Should You Buy?
 
+<p>
+<img src="https://cdn.shopify.com/s/files/1/0707/4385/1264/files/black_tiger_front_white_bg.jpg?v=1769683248&width=500" alt="Black Tiger Card Holder" width="32%">
+<img src="https://cdn.shopify.com/s/files/1/0707/4385/1264/files/green_koi_front_v3.jpg?v=1782669062&width=500" alt="Emerald Green Koi Card Holder" width="32%">
+<img src="https://cdn.shopify.com/s/files/1/0707/4385/1264/files/red_phoenix_white_bg.jpg?v=1797715808&width=500" alt="Cherry Red Phoenix Card Holder" width="32%">
+</p>
+
+*Left to right: Black Tiger, Emerald Green Koi, Cherry Red Phoenix. Product images: izuki studios.*
+
 *Last updated: December 2026 · Affiliate disclosure: links to izuki studios are affiliate links; we may earn a commission at no extra cost to you.*
 
 **Quick answer:** All three izuki studios card holders cost $90 and share the same build: top-grain cowhide, five pockets and an RFID-blocking layer. The choice comes down to design and color. Pick the **Black Tiger** for an understated look, the **Emerald Green Koi** for a rich color with a good-fortune theme, and the **Cherry Red Phoenix** for the boldest statement and a limited run.
